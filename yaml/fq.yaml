@@ -15,6 +15,8 @@ payload:
 - DOMAIN-SUFFIX,groq.com
 - DOMAIN-SUFFIX,twimg.com
 - DOMAIN-SUFFIX,git.io
+- DOMAIN-SUFFIX,tiktokcdn-us.com
+- DOMAIN-SUFFIX,tiktok-row.net
 - DOMAIN-SUFFIX,tiktokcdn.com
 - DOMAIN-SUFFIX,tiktokv.us
 - DOMAIN-SUFFIX,tiktokv.com
